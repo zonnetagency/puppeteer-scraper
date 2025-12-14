@@ -1,0 +1,8 @@
+{
+    "actorSpecification": 1,
+    "name": "restaurant-availability",
+    "version": "1.0.0",
+    "buildTag": "latest",
+    "environmentVariables": {},
+    "dockerfile": "./Dockerfile"
+}
